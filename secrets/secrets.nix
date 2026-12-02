@@ -11,7 +11,11 @@ in
     user
     system
   ];
-  "ovpn.age".publicKeys = [
+  "biyun-ovpn.age".publicKeys = [
+    user
+    system
+  ];
+  "seed-ovpn.age".publicKeys = [
     user
     system
   ];

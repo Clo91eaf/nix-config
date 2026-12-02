@@ -23,8 +23,13 @@
       mode = "0400";
     };
 
-    ovpn = {
-      file = ../../secrets/ovpn.age;
+    biyun-ovpn = {
+      file = ../../secrets/biyun-ovpn.age;
+      mode = "0400";
+    };
+    
+    seed-ovpn = {
+      file = ../../secrets/seed-ovpn.age;
       mode = "0400";
     };
   };

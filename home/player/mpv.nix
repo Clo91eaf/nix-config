@@ -1,8 +1,10 @@
 { pkgs, ... }:
 {
-  home.packages = with pkgs; [
-    mpv
-  ];
-
-  programs.mpv.config.volume = 10;
+  programs.mpv = {
+    enable = true;
+    config.volume = 10;
+    scripts = [
+      pkgs.mpvScripts.uosc
+    ];
+  };
 }

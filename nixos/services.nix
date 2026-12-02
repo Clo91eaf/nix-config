@@ -22,8 +22,11 @@
     };
 
     openvpn.servers = {
-      clo91eaf2 = {
-        config = "config ${config.age.secrets.ovpn.path}";
+      biyun-ovpn = {
+        config = "config ${config.age.secrets.biyun-ovpn.path}";
+      };
+      seed-ovpn = {
+        config = "config ${config.age.secrets.seed-ovpn.path}";
       };
     };
 
