@@ -19,4 +19,8 @@ in
     user
     system
   ];
+  "seed-auth.age".publicKeys = [
+    user
+    system
+  ];
 }

@@ -32,6 +32,11 @@
       file = ../../secrets/seed-ovpn.age;
       mode = "0400";
     };
+
+    seed-auth = {
+      file = ../../secrets/seed-auth.age;
+      mode = "0400";
+    };
   };
 
   users.users.Clo91eaf = {

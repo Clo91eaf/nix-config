@@ -27,6 +27,7 @@
       };
       seed-ovpn = {
         config = "config ${config.age.secrets.seed-ovpn.path}";
+        authUserPass = config.age.secrets.seed-auth.path;
       };
     };
 

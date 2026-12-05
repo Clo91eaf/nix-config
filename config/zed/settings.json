@@ -134,6 +134,18 @@
           ]
         }
       ]
+    },
+    {
+      "host": "192.168.100.16",
+      "username": "liyj",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/home/liyj/ICCAD26"
+          ]
+        }
+      ]
     }
   ],
   "project_panel": {
