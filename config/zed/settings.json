@@ -46,6 +46,9 @@
     },
   },
   "agent_servers": {
+    "antigravity-acp": {
+      "type": "registry"
+    },
     "codex-acp": {
       "default_config_options": {
         "reasoning_effort": "medium",
@@ -110,6 +113,11 @@
         },
         {
           "paths": [
+            "/root/yjh-workspace/bmc-workspace/./"
+          ]
+        },
+        {
+          "paths": [
             "/root/yjh-workspace/circt-nix"
           ]
         },
@@ -130,6 +138,11 @@
         },
         {
           "paths": [
+            "/root/yjh-workspace/sir-workspace/./"
+          ]
+        },
+        {
+          "paths": [
             "/root/yjh-workspace/zaozi/./"
           ]
         }
@@ -143,6 +156,11 @@
         {
           "paths": [
             "/home/liyj/ICCAD26"
+          ]
+        },
+        {
+          "paths": [
+            "/home/liyj/yjh/xag-ets2027"
           ]
         }
       ]
@@ -166,8 +184,8 @@
     "expand_terminal_card": false,
     "thinking_display": "always_collapsed",
     "default_model": {
-      "provider": "zed.dev",
-      "model": "claude-sonnet-5",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
       "enable_thinking": true,
       "effort": "high",
     },
