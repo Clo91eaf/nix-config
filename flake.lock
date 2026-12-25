@@ -150,6 +150,26 @@
         "type": "github"
       }
     },
+    "linuxqq-wayland-fix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798096785,
+        "narHash": "sha256-oqwa7CCjAiZZ4A8ACjF8XzfHHl19zySYJwp2yM2p0SU=",
+        "owner": "SHORiN-KiWATA",
+        "repo": "linuxqq-wayland-fix",
+        "rev": "8ce3bfbe21a0ca3fa11b6226a0e23aabdc8402ae",
+        "type": "github"
+      },
+      "original": {
+        "owner": "SHORiN-KiWATA",
+        "repo": "linuxqq-wayland-fix",
+        "type": "github"
+      }
+    },
     "luciole": {
       "inputs": {
         "nixpkgs": [
@@ -261,6 +281,7 @@
         "clash-verge-nixpkgs": "clash-verge-nixpkgs",
         "fcitx5-mellow-themes": "fcitx5-mellow-themes",
         "home-manager": "home-manager",
+        "linuxqq-wayland-fix": "linuxqq-wayland-fix",
         "luciole": "luciole",
         "nixpkgs": "nixpkgs",
         "nixpkgs-yet": "nixpkgs-yet",

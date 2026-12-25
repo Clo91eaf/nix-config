@@ -27,6 +27,10 @@
       url = "github:sanweiya/fcitx5-mellow-themes";
       flake = false;
     };
+    linuxqq-wayland-fix = {
+      url = "github:SHORiN-KiWATA/linuxqq-wayland-fix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     phono-fcitx5-addon = {
       url = "github:phono-project/phono-fcitx5-addon/main";
       flake = false;

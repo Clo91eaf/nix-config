@@ -305,7 +305,7 @@ spawn-at-startup "noctalia"
 spawn-at-startup "zen"
 spawn-at-startup "obsidian"
 spawn-at-startup "Telegram"
-spawn-at-startup "qq"
+spawn-at-startup "linuxqq-wayland-fix"
 
 spawn-sh-at-startup "dsh web --no-open --port 6767"
 
