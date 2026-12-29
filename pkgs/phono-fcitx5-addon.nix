@@ -16,13 +16,13 @@
 
 let
   coreSdk = fetchurl {
-    url = "https://github.com/phono-project/phono-core/releases/download/v0.1.2/phono-core-sdk-0.1.2-linux-x86_64.tar.gz";
-    hash = "sha256-0lH8dWh+0xJXTJ7l3V/xTdGcSQ6HVetsAEC3GnCtBt0=";
+    url = "https://github.com/phono-project/phono-core/releases/download/v0.2.0/phono-core-sdk-0.2.0-linux-x86_64.tar.gz";
+    hash = "sha256-3remX5yCwmtLAcCph1pKxfF58rd4thwJ7dgacItnYpg=";
   };
 in
 stdenv.mkDerivation {
   pname = "phono-fcitx5-addon";
-  version = "0.1.3";
+  version = "0.2.0";
 
   inherit src;
 
