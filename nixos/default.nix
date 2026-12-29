@@ -11,7 +11,7 @@
       enable = true;
       wifi.backend = "iwd";
     };
-    # Only SSH is exposed; loopback services (QQ, clash, etc.) are unaffected.
+    # Only SSH is exposed; loopback services (QQ, mihomo, etc.) are unaffected.
     firewall = {
       enable = true;
       allowedTCPPorts = [ 22 ];

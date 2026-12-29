@@ -23,4 +23,12 @@ in
     user
     system
   ];
+  "mihomo-subscription.age".publicKeys = [
+    user
+    system
+  ];
+  "mihomo-controller-secret.age".publicKeys = [
+    user
+    system
+  ];
 }
