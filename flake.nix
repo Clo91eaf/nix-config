@@ -5,8 +5,6 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     # https://yet.nixoscn.org/
     nixpkgs-yet.url = "github:NixOS/nixpkgs/1d060086d60cb76a40cf37109f979d88a5bd6396";
-    # https://github.com/llvm/circt/issues/11509
-    clash-verge-nixpkgs.url = "github:NixOS/nixpkgs/02a1ce73fa5f0021971b47e5d916066f2450b56d";
     home-manager = {
       url = "github:nix-community/home-manager/master";
       inputs.nixpkgs.follows = "nixpkgs";
