@@ -8,8 +8,8 @@
   unified-delay = true;
 
   external-controller-cors = {
-    allow-origins = [ "*" ];
-    allow-private-network = true;
+    allow-origins = [ ];
+    allow-private-network = false;
   };
 
   tun = {

@@ -27,8 +27,4 @@ in
     user
     system
   ];
-  "mihomo-controller-secret.age".publicKeys = [
-    user
-    system
-  ];
 }
